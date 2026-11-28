@@ -1,12 +1,8 @@
 :root {
     --primary-color: #055a05;
-    /* forest green */
     --secondary-color: #f4a261;
-    /* warm sand (restored variable used in header border) */
     --accent1-color: #264653;
-    /* dark slate blue */
     --accent2-color: #e9c46a;
-    /* light golden yellow */
     --heading-font: "Times New Roman", Georgia, serif;
     --body-font: Arial, Helvetica, sans-serif;
 }
@@ -30,7 +26,7 @@ footer {
     margin: 0 auto;
 }
 
-/* --- UPGRADED HEADER: CSS Grid + Flexbox --- */
+/* --- HEADER: CSS Grid + Flexbox --- */
 header {
     display: grid;
     grid-template-columns: 150px 1fr;
@@ -47,14 +43,19 @@ header img {
 }
 
 header nav {
-    display: flex;
-    justify-content: flex-end;
-    gap: 16px;
     margin: 0;
     padding: 0;
 }
 
+header nav ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+    list-style: none;
+}
+
 header nav a {
+    display: block;
     color: #ffffff;
     text-decoration: none;
     font-weight: bold;
@@ -82,7 +83,7 @@ article {
     padding: 8px;
 }
 
-/* --- HERO SECTION (Preserved from Week 03) --- */
+/* --- HERO SECTION --- */
 .hero {
     position: relative;
 }
@@ -100,7 +101,7 @@ article {
     padding: 16px;
     text-align: center;
     background-color: rgba(38, 70, 83, 0.7);
-    color: #fff;
+    color: #ffffff;
 }
 
 .hero article {
@@ -111,7 +112,7 @@ article {
     margin: 0;
     overflow: auto;
     background-color: rgba(38, 70, 83, 0.85);
-    color: #fff;
+    color: #ffffff;
 }
 
 .hero article img {
@@ -120,7 +121,7 @@ article {
     margin-left: 12px;
 }
 
-/* --- NEW HISTORY SECTION: 3-Column Grid --- */
+/* --- HISTORY SECTION: 3-Column Grid --- */
 .history h2 {
     text-align: center;
     margin-bottom: 12px;
@@ -145,7 +146,7 @@ article {
     line-height: 1.5;
 }
 
-/* --- NEW ADVENTURES SECTION: 5 Horizontal Figures --- */
+/* --- ADVENTURES SECTION: 5 Horizontal Figures --- */
 .adventures h2 {
     text-align: center;
     margin-bottom: 12px;
@@ -178,7 +179,7 @@ article {
     color: var(--accent1-color);
 }
 
-/* --- UPGRADED FOOTER: Flexbox with Social Icons Right --- */
+/* --- FOOTER: Flexbox with Social Icons Right --- */
 footer {
     display: flex;
     justify-content: space-between;
@@ -210,6 +211,3 @@ footer p {
     height: 30px;
     display: block;
 }
-
-
-
