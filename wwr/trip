@@ -1,0 +1,133 @@
+<!-- Call to Action linking to another page -->
+<section class="page-banner">
+    <h1>1. RiverRush Rafting Adventures.</h1>
+    <p>Short sentence inviting the visitor to reach out or ask questions.</p>
+    <a href="contact.html" class="action-btn">Contact Our Team</a>
+</section>
+
+<!-- 3-Column Card Grid -->
+<section class="three-col-grid">
+    <article class="item-card">
+        <img src="images/photo1.jpg" alt="Description of first item">
+        <h2>Option One Title</h2>
+        <p>Detailed description covering duration, difficulty level, and highlights.</p>
+    </article>
+
+    <article class="item-card">
+        <img src="images/photo2.jpg" alt="Description of second item">
+        <h2>Option Two Title</h2>
+        <p>Detailed description covering duration, difficulty level, and highlights.</p>
+    </article>
+
+    <article class="item-card">
+        <img src="images/photo3.jpg" alt="Description of third item">
+        <h2>Option Three Title</h2>
+        <p>Detailed description covering duration, difficulty level, and highlights.</p>
+    </article>
+</section>
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- TODO 1: Write a 1-sentence description of your Trips page (Criterion 5) -->
+    <meta name="description" content="...">
+    <meta name="author" content="Ugbede Yakubu">
+    <title>RiverRush Rafting | Trips</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+<body>
+    <!-- Criterion 18: Common Header & Navigation -->
+    <header>
+        <img src="images/rafting_logo.jpg" alt="RiverRush Rafting Company Logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Criterion 14: Call to Action linking to contact.html -->
+        <section class="page-banner">
+            <h1>Our White Water Rafting Trips</h1>
+            <p>Have questions about group bookings, skill levels, or custom dates? Reach out to our guides today!</p>
+            <a href="contact.html" class="action-btn">Contact Us to Book</a>
+        </section>
+
+        <!-- Criteria 15 & 17: Three Trip Descriptions with Photos in a 3-Column Grid -->
+        <section class="three-col-grid">
+            <article class="item-card">
+                <!-- TODO 2: Replace with your real image filename & trip 1 details -->
+                <img src="images/half-day.jpg" alt="Describe trip 1 photo">
+                <h2>Trip 1 Name</h2>
+                <p>Write 2-3 sentences describing duration, rapid class, scenery, and what is included.</p>
+            </article>
+
+            <article class="item-card">
+                <!-- TODO 3: Replace with your real image filename & trip 2 details -->
+                <img src="images/manager.jpg" alt="Describe trip 2 photo">
+                <h2>Trip 2 Name</h2>
+                <p>Write 2-3 sentences describing duration, rapid class, scenery, and what is included.</p>
+            </article>
+
+            <article class="item-card">
+                <!-- TODO 4: Replace with your real image filename & trip 3 details -->
+                <img src="images/happy-client.jpg" alt="Describe trip 3 photo">
+                <h2>Trip 3 Name</h2>
+                <p>Write 2-3 sentences describing duration, rapid class, scenery, and what is included.</p>
+            </article>
+        </section>
+
+        <!-- Criterion 16: Trip Summary Comparison Table -->
+        <section>
+            <h2>Trip Comparison &amp; Schedule</h2>
+            <table class="schedule-table">
+                <thead>
+                    <tr>
+                        <th>Trip Name</th>
+                        <th>Duration</th>
+                        <th>Difficulty</th>
+                        <th>Minimum Age</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- TODO 5: Add 3 <tr> rows matching your 3 trips above -->
+                    <tr>
+                        <td>Trip 1 Name</td>
+                        <td>Half Day (3 hrs)</td>
+                        <td>Class I–II</td>
+                        <td>6+</td>
+                        <td>$65</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <!-- Criterion 18: Common Footer -->
+    <footer>
+        <p>&copy; 2026 RiverRush Rafting | Ugbede Yakubu</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.jpg" alt="Facebook">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.jpg" alt="LinkedIn">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.jpg" alt="Instagram">
+            </a>
+        </nav>
+    </footer>
+</body>
+</html>

@@ -1,132 +1,83 @@
-<<!DOCTYPE html>
-    <html lang="en">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to RiverRush Rafting! Book safe and exciting white water rafting trips for families and thrill-seekers.">
+    <meta name="author" content="Ugbede Yakubu">
+    <title>RiverRush Rafting | Home</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+<body>
+    <header>
+        <img src="images/rafting_logo.jpg" alt="RiverRush Rafting Company Logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+        
+    <main>
+        <!-- 1. HERO SECTION (Criteria 7 & 8) -->
+        <div class="hero">
+            <img src="images/manager.jpg" alt="White water rafting adventure">
+            <h1>Your best adventure moment!</h1>
+        </div>
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description"
-          content="Contact RiverRush Rafting for trip reservations, general inquiries, or directions to our river outpost. Call, email, or send us a message today.">
-        <meta name="author" content="Ugbede Yakubu">
-        <title>RiverRush Rafting | Contact Us</title>
-        <link rel="stylesheet" href="styles/rafting.css">
-    </head>
+        <!-- 2. MULTI-COLUMN CTA + NEWSLETTER GRID (Criteria 9, 10, 12) -->
+        <section class="home-cta-newsletter">
+            <div class="cta-box">
+                <h2>Ready for the Rapids?</h2>
+                <p>Whether you are a first-time paddler or an experienced thrill-seeker, our certified guides lead unforgettable white water adventures through scenic river canyons. Browse our half-day, full-day, and overnight expeditions to find your perfect trip.</p>
+                <a href="trips.html" class="cta-button">Explore Our Trips</a>
+            </div>
 
-    <body>
-        <header>
-            <img src="images/rafting_logo.jpg" alt="RiverRush Rafting Company Logo">
-            <nav>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="trips.html">Trips</a></li>
-                    <li><a href="contact.html">Contact Us</a></li>
-                </ul>
-            </nav>
-        </header>
+            <div class="newsletter-box">
+                <h2>Join Our River Newsletter</h2>
+                <form action="#" method="post">
+                    <label for="sub-name">Full Name</label>
+                    <input type="text" id="sub-name" name="sub-name" required>
 
-        <main>
-            <h1>Contact RiverRush Rafting</h1>
+                    <label for="sub-email">Email Address</label>
+                    <input type="email" id="sub-email" name="sub-email" required>
 
-            <section class="contact-info-grid">
-                <div class="company-details">
-                    <h2>Get in Touch</h2>
-                    <p><strong>Address:</strong> 123 Rapid River Road, Canyon View, CO 81212</p>
-                    <p><strong>Phone:</strong> (555) 234-5678 | (555) 987-6543</p>
-                    <p><strong>Email:</strong> info@riverrushrafting.com</p>
-                </div>
-
-                <div class="map-container">
-                    <iframe src="https://google.com" width="400" height="300" allowfullscreen=""
-                      loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-                      title="RiverRush Rafting Outpost Location">
-                    </iframe>
-                </div>
-            </section>
-
-            <section class="employees">
-                <h2>Meet Our Team</h2>
-                <div class="employee-gallery">
-                    <figure>
-                        <img src="images/employee1.jpg" alt="Sarah Jenkins, Lead River Guide">
-                        <figcaption>Sarah Jenkins — Lead River Guide</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="images/employee2.jpg"
-                          alt="Marcus Vance, Safety & Operations Manager">
-                        <figcaption>Marcus Vance — Safety &amp; Operations Manager</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="images/employee3.jpg"
-                          alt="Elena Rostova, Guest Services Coordinator">
-                        <figcaption>Elena Rostova — Guest Services Coordinator</figcaption>
-                    </figure>
-                </div>
-            </section>
-
-            <section class="contact-form-section">
-                <h2>Send Us a Message</h2>
-                <form action="#" method="post" class="contact-form">
-                    <div class="form-group">
-                        <label for="username">Full Name</label>
-                        <input type="text" id="username" name="username"
-                          placeholder="Enter your full name" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="useremail">Email Address</label>
-                        <input type="email" id="useremail" name="useremail"
-                          placeholder="you@example.com" required>
-                    </div>
-
-                    <fieldset class="form-group radio-group">
-                        <legend>Purpose of Message</legend>
-                        <label>
-                            <input type="radio" name="purpose" value="general" checked> General
-                            Inquiry
-                        </label>
-                        <label>
-                            <input type="radio" name="purpose" value="reservation"> Reservation
-                            Question
-                        </label>
-                        <label>
-                            <input type="radio" name="purpose" value="website"> Website Suggestion
-                        </label>
-                    </fieldset>
-
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5"
-                          placeholder="How can we help you plan your adventure?"
-                          required></textarea>
-                    </div>
-
-                    <div class="form-group checkbox-group">
-                        <label>
-                            <input type="checkbox" id="newsletter" name="newsletter" value="yes">
-                            Please subscribe me to the monthly newsletter
-                        </label>
-                    </div>
-
-                    <button type="submit" class="submit-btn">Send My Message</button>
+                    <button type="submit" class="submit-btn">Subscribe Now</button>
                 </form>
-            </section>
-        </main>
+            </div>
+        </section>
 
-        <footer>
-            <p>&copy; 2026 RiverRush Rafting | Ugbede Yakubu</p>
-            <nav class="socialmedia">
-                <a href="https://facebook.com">
-                    <img src="images/facebook.svg.jpg" alt="Facebook">
-                </a>
-                <a href="https://linkedin.com">
-                    <img src="images/linkedin.svg.jpg" alt="LinkedIn">
-                </a>
-                <a href="https://instagram.com">
-                    <img src="images/instagram.svg.jpg" alt="Instagram">
-                </a>
-            </nav>
-        </footer>
+        <!-- 3. PURPOSE & OFFERINGS CSS GRID (Criterion 11) -->
+        <section class="home-offerings-grid">
+            <div class="offering-card">
+                <img src="images/half-day.jpg" alt="Rafters paddling together on a sunny half-day river trip">
+                <h2>Our Purpose</h2>
+                <p>At RiverRush Rafting, our mission is to connect families and adventurers with the beauty of wild rivers through safe, guided outdoor experiences.</p>
+            </div>
+            <div class="offering-card">
+                <img src="images/happy-client.jpg" alt="Smiling guests celebrating after a white water rafting trip">
+                <h2>Our Offerings</h2>
+                <p>We offer calm half-day floats, thrilling full-day canyon runs, and overnight river expeditions for every skill level.</p>
+            </div>
+        </section>
+    </main>
 
-    </body>
-
-    </html>
+    <footer>
+        <p>&copy; 2026 RiverRush Rafting | Ugbede Yakubu</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.jpg" alt="Facebook">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.jpg" alt="LinkedIn">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.jpg" alt="Instagram">
+            </a>
+        </nav>
+    </footer>
+</body>
+</html>

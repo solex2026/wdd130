@@ -16,6 +16,8 @@
 body {
     font-family: var(--body-font);
     color: var(--accent1-color);
+    background-color: #ffffff;
+    line-height: 1.5;
 }
 
 header,
@@ -26,7 +28,9 @@ footer {
     margin: 0 auto;
 }
 
-/* --- HEADER: CSS Grid + Flexbox --- */
+/* =========================================
+   HEADER & NAVIGATION (Shared Across All Pages)
+   ========================================= */
 header {
     display: grid;
     grid-template-columns: 150px 1fr;
@@ -83,7 +87,9 @@ article {
     padding: 8px;
 }
 
-/* --- HERO SECTION --- */
+/* =========================================
+   HERO SECTION (Home & About Pages)
+   ========================================= */
 .hero {
     position: relative;
 }
@@ -97,10 +103,11 @@ article {
 .hero h1 {
     position: absolute;
     top: 20px;
+    left: 0;
     width: 100%;
     padding: 16px;
     text-align: center;
-    background-color: rgba(38, 70, 83, 0.7);
+    background-color: rgba(38, 70, 83, 0.8);
     color: #ffffff;
 }
 
@@ -126,8 +133,11 @@ article {
     margin-left: 12px;
 }
 
-/* --- HISTORY SECTION: 3-Column Grid --- */
-.history h2 {
+/* =========================================
+   ABOUT US PAGE SECTIONS
+   ========================================= */
+.history h2,
+.adventures h2 {
     text-align: center;
     margin-bottom: 12px;
 }
@@ -148,13 +158,6 @@ article {
 .history-content p {
     margin: 0;
     padding: 0;
-    line-height: 1.5;
-}
-
-/* --- ADVENTURES SECTION: 5 Horizontal Figures --- */
-.adventures h2 {
-    text-align: center;
-    margin-bottom: 12px;
 }
 
 .adventure-gallery {
@@ -184,41 +187,167 @@ article {
     color: var(--accent1-color);
 }
 
-/* --- FOOTER: Flexbox with Social Icons Right --- */
-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color: var(--primary-color);
-    color: #ffffff;
-    padding: 12px 20px;
-    margin-top: 20px;
+/* =========================================
+   HOME PAGE (index.html)
+   ========================================= */
+.home-cta-newsletter,
+.home-offerings-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
 }
 
-footer p {
-    margin: 0;
+.cta-box,
+.newsletter-box,
+.offering-card {
+    background-color: #f9f9f9;
+    border: 1px solid #cccccc;
+    border-top: 4px solid var(--primary-color);
+    border-radius: 4px;
+    padding: 18px;
+}
+
+.cta-box h2,
+.newsletter-box h2,
+.offering-card h2 {
+    margin-bottom: 10px;
+}
+
+.cta-box p,
+.offering-card p {
+    margin: 0 0 12px 0;
     padding: 0;
 }
 
-.socialmedia {
+.offering-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.newsletter-box form {
     display: flex;
-    gap: 12px;
-    margin: 0;
-    padding: 0;
+    flex-direction: column;
+    gap: 8px;
 }
 
-.socialmedia a {
-    text-decoration: none;
+.newsletter-box label {
+    font-weight: bold;
+    font-size: 0.95rem;
 }
 
-.socialmedia img {
-    width: 30px;
-    height: 30px;
-    display: block;
+.newsletter-box input {
+    padding: 8px 10px;
+    border: 1px solid #bbbbbb;
+    border-radius: 4px;
+    font-family: var(--body-font);
+    font-size: 0.95rem;
+    color: var(--accent1-color);
 }
 
 /* =========================================
-   CONTACT US PAGE ADDITIONS
+   TRIPS PAGE (trips.html)
+   ========================================= */
+.page-banner {
+    text-align: center;
+    background-color: #f9f9f9;
+    border: 1px solid #cccccc;
+    border-top: 4px solid var(--primary-color);
+    border-radius: 4px;
+    padding: 20px;
+}
+
+.page-banner h1 {
+    margin-bottom: 8px;
+}
+
+.page-banner p {
+    margin: 0 auto 12px auto;
+    padding: 0;
+    max-width: 650px;
+}
+
+.action-btn,
+.cta-button {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 12px 20px;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.action-btn:hover,
+.cta-button:hover {
+    background-color: var(--accent2-color);
+    color: var(--accent1-color);
+}
+
+.three-col-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.item-card {
+    background-color: #f9f9f9;
+    border: 1px solid #cccccc;
+    border-top: 4px solid var(--secondary-color);
+    border-radius: 4px;
+    padding: 14px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.item-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.item-card h2 {
+    font-size: 1.25rem;
+    margin-bottom: 6px;
+}
+
+.item-card p {
+    margin: 6px 0;
+    padding: 0;
+    font-size: 0.95rem;
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+.schedule-table th,
+.schedule-table td {
+    border: 1px solid #cccccc;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+.schedule-table thead {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+.schedule-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* =========================================
+   CONTACT US PAGE (contact.html)
    ========================================= */
 .company-header {
     text-align: center;
@@ -283,6 +412,7 @@ footer p {
 }
 
 .form-row input,
+.form-group input,
 .form-group textarea {
     width: 100%;
     padding: 8px 10px;
@@ -366,3 +496,53 @@ footer p {
     font-weight: bold;
     color: var(--accent1-color);
 }
+
+/* =========================================
+   FOOTER (Shared Across All Pages)
+   ========================================= */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border-top: 4px solid var(--secondary-color);
+    padding: 12px 20px;
+    margin-top: 20px;
+}
+
+footer p {
+    margin: 0;
+    padding: 0;
+}
+
+.socialmedia {
+    display: flex;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+}
+
+.socialmedia a {
+    text-decoration: none;
+}
+
+.socialmedia img {
+    width: 30px;
+    height: 30px;
+    display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
