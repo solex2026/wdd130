@@ -28,9 +28,6 @@ footer {
     margin: 0 auto;
 }
 
-/* =========================================
-   HEADER & NAVIGATION (Shared Across All Pages)
-   ========================================= */
 header {
     display: grid;
     grid-template-columns: 150px 1fr;
@@ -87,9 +84,7 @@ article {
     padding: 8px;
 }
 
-/* =========================================
-   HERO SECTION (Home & About Pages)
-   ========================================= */
+/* HERO SECTION */
 .hero {
     position: relative;
 }
@@ -133,9 +128,7 @@ article {
     margin-left: 12px;
 }
 
-/* =========================================
-   ABOUT US PAGE SECTIONS
-   ========================================= */
+/* ABOUT US PAGE */
 .history h2,
 .adventures h2 {
     text-align: center;
@@ -187,9 +180,7 @@ article {
     color: var(--accent1-color);
 }
 
-/* =========================================
-   HOME PAGE (index.html)
-   ========================================= */
+/* HOME PAGE */
 .home-cta-newsletter,
 .home-offerings-grid {
     display: grid;
@@ -247,9 +238,7 @@ article {
     color: var(--accent1-color);
 }
 
-/* =========================================
-   TRIPS PAGE (trips.html)
-   ========================================= */
+/* TRIPS PAGE */
 .page-banner {
     text-align: center;
     background-color: #f9f9f9;
@@ -346,9 +335,7 @@ article {
     background-color: #f9f9f9;
 }
 
-/* =========================================
-   CONTACT US PAGE (contact.html)
-   ========================================= */
+/* CONTACT US PAGE */
 .company-header {
     text-align: center;
     margin-bottom: 8px;
@@ -497,9 +484,7 @@ article {
     color: var(--accent1-color);
 }
 
-/* =========================================
-   FOOTER (Shared Across All Pages)
-   ========================================= */
+/* FOOTER */
 footer {
     display: flex;
     justify-content: space-between;
@@ -532,17 +517,3 @@ footer p {
     height: 30px;
     display: block;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
